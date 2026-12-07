@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.33.0](https://github.com/gopad/gopad-go/compare/v1.32.0...v1.33.0) (2026-12-07)
+
+* automated release update [skip ci] ([3c08e17](https://github.com/gopad/gopad-go/commit/3c08e170eb1df3f892ad1a1c17ba5d98276f7dd2))
+
+### Dependencies
+
+* **minor:** update module github.com/oapi-codegen/runtime to v1.10.0 ([#211](https://github.com/gopad/gopad-go/issues/211)) ([595e5d7](https://github.com/gopad/gopad-go/commit/595e5d7b075055a2c0a65ba83f53ba41f3a0631c))
+* **mise:** update dependency goreleaser to v2.20.4 ([#210](https://github.com/gopad/gopad-go/issues/210)) ([902f5d2](https://github.com/gopad/gopad-go/commit/902f5d219ad7e6e9eec799510793d29f75ff7965))
+* **mise:** update dependency goreleaser to v2.20.5 ([#212](https://github.com/gopad/gopad-go/issues/212)) ([c1162b8](https://github.com/gopad/gopad-go/commit/c1162b8876fafe998820503c4ef3ce2e52a1ada5))
+* **mise:** update dependency prek to v0.5.12 ([#207](https://github.com/gopad/gopad-go/issues/207)) ([470672b](https://github.com/gopad/gopad-go/commit/470672bcbb97e5c45cd49bdf2b19255bcc89ac5c))
+* **mise:** update dependency prek to v0.6.0 ([#208](https://github.com/gopad/gopad-go/issues/208)) ([b4ec378](https://github.com/gopad/gopad-go/commit/b4ec37896edce7f6cd9b9422ba38b6737f6f3e08))
+* **mise:** update dependency prek to v0.6.1 ([#213](https://github.com/gopad/gopad-go/issues/213)) ([b613df1](https://github.com/gopad/gopad-go/commit/b613df13a989e9b6aec1f055e9373943270e2684))
+* **mise:** update dependency task to v3.55.0 ([#209](https://github.com/gopad/gopad-go/issues/209)) ([d96751a](https://github.com/gopad/gopad-go/commit/d96751ac74a5ce0633fdae005a4815e962c04a2b))
+
 ## [1.32.0](https://github.com/gopad/gopad-go/compare/v1.31.0...v1.32.0) (2026-11-23)
 
 ### Features

@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.33.1](https://github.com/gopad/gopad-go/compare/v1.33.0...v1.33.1) (2026-12-28)
+
+* automated release update [skip ci] ([606ab82](https://github.com/gopad/gopad-go/commit/606ab829779b409aa90257334ff7d67c8c69729f))
+* automated release update [skip ci] ([95a65da](https://github.com/gopad/gopad-go/commit/95a65da7c4a29ebd58d10f15d6142ada6764c346))
+
+### Dependencies
+
+* **mise:** update dependency go to v1.27.5 ([#214](https://github.com/gopad/gopad-go/issues/214)) ([48a6328](https://github.com/gopad/gopad-go/commit/48a632862ee04658afb8fc47c897395df3b54e24))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#215](https://github.com/gopad/gopad-go/issues/215)) ([2ab6df3](https://github.com/gopad/gopad-go/commit/2ab6df33b968479a1df65bf1939f096c24ea54da))
+* **mise:** update dependency goreleaser to v2.20.6 ([#217](https://github.com/gopad/gopad-go/issues/217)) ([4f63a07](https://github.com/gopad/gopad-go/commit/4f63a071f3d4d0f8ff151d21eeddf3ad7f8deb94))
+* **mise:** update dependency goreleaser to v2.20.7 ([#219](https://github.com/gopad/gopad-go/issues/219)) ([28b0e3b](https://github.com/gopad/gopad-go/commit/28b0e3bf23841cc8a6876e23229f9cdef3ca3a13))
+* **mise:** update dependency prek to v0.6.2 ([#218](https://github.com/gopad/gopad-go/issues/218)) ([31c33a8](https://github.com/gopad/gopad-go/commit/31c33a8b956a1c3524aee9ae8cf9de021658d2a2))
+* **mise:** update module go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint to v2.16.0 ([#216](https://github.com/gopad/gopad-go/issues/216)) ([9b421e1](https://github.com/gopad/gopad-go/commit/9b421e1db6efa7a809b3bdd1b037e9655c7f47f7))
+* **mise:** update module go:github.com/mgechev/revive to v1.18.0 ([cd06635](https://github.com/gopad/gopad-go/commit/cd06635099e65812174d55f4b4e65f2938af3f4f))
+* **patch:** update module github.com/oapi-codegen/runtime to v1.10.1 ([#221](https://github.com/gopad/gopad-go/issues/221)) ([c9fd25c](https://github.com/gopad/gopad-go/commit/c9fd25c3cb0f662420bfa7bd7d127817949eca76))
+
 ## [1.33.0](https://github.com/gopad/gopad-go/compare/v1.32.0...v1.33.0) (2026-12-07)
 
 * automated release update [skip ci] ([3c08e17](https://github.com/gopad/gopad-go/commit/3c08e170eb1df3f892ad1a1c17ba5d98276f7dd2))
